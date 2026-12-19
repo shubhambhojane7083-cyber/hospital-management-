@@ -1,0 +1,38 @@
+HOW TO START THE HOSPITAL BOOKING SYSTEM
+
+Option 1: Using the start.bat file (Recommended for Windows)
+------------------------------------------------------------
+1. Double-click on start.bat file in the hospital-booking folder
+2. Two command prompt windows will open:
+   - One for the backend server (running on port 5000)
+   - One for the frontend server (running on port 3000)
+3. Wait for both servers to start completely
+4. Open your browser and go to http://localhost:3000
+
+Option 2: Manual start
+----------------------
+Terminal 1 (Backend):
+1. Open a command prompt/terminal
+2. Navigate to the hospital-booking/backend directory
+3. Run: npm run dev
+
+Terminal 2 (Frontend):
+1. Open another command prompt/terminal
+2. Navigate to the hospital-booking/frontend directory
+3. Run: npm start
+
+Access the application:
+- Frontend URL: http://localhost:3000
+- Backend API: http://localhost:5000
+- API Documentation: http://localhost:5000/api/docs
+
+Demo Credentials:
+- Admin: admin@hospital.com / Admin@123
+- Patient: john.doe@email.com / Patient@123
+- Doctor: dr.sarah.johnson@hospital.com / Doctor@123
+
+Prerequisites:
+- Node.js 16+ installed
+- PostgreSQL database (for full functionality)
+
+Note: If you don't have PostgreSQL installed, the application will still start but some features may not work properly.
